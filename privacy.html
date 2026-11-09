@@ -12,54 +12,81 @@
 <header>
   <h1>Privacy Policy</h1>
   <p class="lede">Simple Lore</p>
-  <p class="muted">Effective 1 November 2026</p>
+  <p class="muted">Effective 8 November 2026</p>
   <nav><a href="index.html">Home</a><a href="support.html">Support</a></nav>
 </header>
 <div class="panel">
   <p><strong>The short version.</strong> Simple Lore has no account system and no server of its own.
-  Your books and reading data stay on your devices. If you turn on iCloud sync, your reading
-  progress, bookmarks, highlights and notes are stored in your own iCloud account. If you add a
-  book server, the app talks only to that server. Arosemena Apps never receives your data.
-  Nothing is sold or used for advertising.</p>
+  Your books and reading data stay on your devices. If you turn on iCloud sync, your reading data and
+  server connections are stored in your own iCloud account, and server passwords go through iCloud
+  Keychain. If you add a book server, the app talks only to that server. Arosemena Apps never
+  receives your data. Nothing is sold, shared or used for advertising.</p>
 </div>
 
 <h2>What is stored on your device</h2>
 <table>
   <thead><tr><th>Information</th><th>Why</th></tr></thead>
   <tbody>
-    <tr><td>Books you import or download, and their covers</td><td>So you can read offline</td></tr>
+    <tr><td>Books you import or download, and their covers</td><td>So you can read and listen offline</td></tr>
     <tr><td>Titles, authors, series and other book details</td><td>Your library, search and filters</td></tr>
-    <tr><td>Reading positions, bookmarks, highlights, notes, reading status, collections</td><td>So you can pick up where you left off</td></tr>
-    <tr><td>Reading settings (typeface, theme, margins)</td><td>Your preferences</td></tr>
-    <tr><td>Addresses and usernames of servers you add</td><td>To connect to them</td></tr>
-    <tr><td>Passwords and sign-in tokens for those servers</td><td>Stored in the iOS Keychain on this device only</td></tr>
+    <tr><td>Reading and listening positions, bookmarks, highlights, notes, reading status, favorites, collections</td><td>So you can pick up where you left off</td></tr>
+    <tr><td>Reading and playback settings</td><td>Your preferences</td></tr>
+    <tr><td>Follow Along matching data</td><td>Highlighting narration in a book you prepared</td></tr>
+    <tr><td>Download queue and partial downloads</td><td>So downloads can continue later</td></tr>
+    <tr><td>Names, addresses, usernames and library choices for servers you add</td><td>To connect to them</td></tr>
+    <tr><td>Server passwords and sign-in tokens</td><td>Stored in the iOS Keychain</td></tr>
   </tbody>
 </table>
 
 <h2>iCloud (optional)</h2>
-<p>If you turn on <strong>Sync with iCloud</strong>, Simple Lore stores your reading positions,
-listening positions, bookmarks, highlights, notes, reading status, collections and default reading
-settings in your private iCloud database. Apple operates iCloud; Arosemena Apps cannot see it.
-<strong>Book files are never uploaded.</strong> Turning sync off stops syncing; delete Simple Lore's
-data in Settings → [your name] → iCloud to remove it from iCloud.</p>
+<p>If you turn on <strong>Sync with iCloud</strong>, Simple Lore stores the following in your private
+iCloud database, which Apple operates and Arosemena Apps cannot see:</p>
+<ul>
+  <li>reading and listening positions, bookmarks, highlights and notes;</li>
+  <li>reading status, favorites and collections;</li>
+  <li>default reading settings;</li>
+  <li>your server connections: each server's type, name, address, username, library choices and display order.</li>
+</ul>
+<p><strong>Book files are never uploaded.</strong> Follow Along matching data is not synced.</p>
+<p><strong>Passwords</strong> for servers are never stored in Simple Lore's iCloud records. While iCloud
+sync is on, they are saved to iCloud Keychain, so they reach your other devices only if iCloud
+Keychain is turned on for your Apple Account. Otherwise they stay in this device's Keychain, and you
+enter the password once on each device. Sign-in tokens issued by a server always stay on the
+device that received them.</p>
 
 <h2>Servers you add (optional)</h2>
-<p>When you connect an OPDS catalog, BookLore, BookOrbit or Audiobookshelf server, Simple Lore sends
-requests only to the address you enter: to sign in, browse, download, stream and, for
-Audiobookshelf, to read and save your listening and reading progress. Those servers are operated by
-you or whoever runs them, under their own policies.</p>
+<p>You can connect an <strong>Audiobookshelf</strong> server or any <strong>OPDS</strong> catalog (many
+library tools, such as BookLore, BookOrbit or Calibre, can provide one). Simple Lore sends requests
+only to the address you enter: to sign in, browse, search, download and stream, and, for
+Audiobookshelf, to read and save your listening and reading progress. Those servers are run by you
+or by whoever operates them, under their own policies. Simple Lore uses your local network only to
+reach a server you added there.</p>
+
+<h2>Follow Along</h2>
+<p>Preparing a book for Follow Along uses Apple's on-device speech recognition. The audio and text are
+processed on your device; the resulting matching data is saved locally and can be deleted or rebuilt
+from the book's details.</p>
+
+<h2>Downloads and notifications</h2>
+<p>Downloaded books are saved in Simple Lore's storage on your device. If you turn on Download
+Notifications, Simple Lore posts local notifications from your device when downloads finish or need
+your attention. No push service or remote server is involved.</p>
 
 <h2>Purchases</h2>
-<p>Optional tips are processed by Apple through the App Store. Simple Lore receives only whether the
-purchase succeeded. Tips unlock nothing.</p>
+<p>Optional tips are processed by Apple through the App Store. Simple Lore learns only whether a
+purchase succeeded and receives no payment details. Tips unlock nothing.</p>
 
 <h2>What is not collected</h2>
 <p>No analytics, no crash-reporting service, no advertising identifiers, no location, no contacts,
-no tracking across apps or websites. Simple Lore does not sell or share data.</p>
+and no tracking across apps or websites. Arosemena Apps does not collect, sell or share your data.</p>
 
 <h2>Retention and deletion</h2>
-<p>Everything stays until you delete it. Deleting a book removes its file; deleting the app removes
-all local data. iCloud data can be deleted from iCloud settings as above.</p>
+<ul>
+  <li><strong>On your device:</strong> data stays until you delete it. Removing a download or deleting a book removes its file. Deleting Simple Lore removes its books and data from the device. iOS may keep Keychain items after an app is deleted, so remove your servers in Simple Lore first; that deletes their saved passwords and tokens.</li>
+  <li><strong>In iCloud:</strong> turning sync off stops syncing but doesn't delete what is already stored. To delete it, go to Settings → [your name] → iCloud and manage storage for Simple Lore. Deleting the app doesn't remove iCloud data.</li>
+  <li><strong>iCloud Keychain:</strong> synced passwords can be removed in the Passwords app.</li>
+  <li><strong>Servers:</strong> removing a server in Simple Lore removes its connection, and with iCloud sync on, it is removed from your other devices too. Simple Lore can't delete anything stored on the server itself; that is up to the server's operator.</li>
+</ul>
 
 <h2>Children</h2>
 <p>Simple Lore does not knowingly collect any personal information from anyone, including children.</p>
