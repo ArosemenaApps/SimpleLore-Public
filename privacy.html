@@ -12,7 +12,7 @@
 <header>
   <h1>Privacy Policy</h1>
   <p class="lede">Simple Lore</p>
-  <p class="muted">Effective 8 November 2026</p>
+  <p class="muted">Effective 18 December 2026</p>
   <nav><a href="index.html">Home</a><a href="support.html">Support</a></nav>
 </header>
 <div class="panel">
@@ -55,12 +55,23 @@ enter the password once on each device. Sign-in tokens issued by a server always
 device that received them.</p>
 
 <h2>Servers you add (optional)</h2>
-<p>You can connect an <strong>Audiobookshelf</strong> server or any <strong>OPDS</strong> catalog (many
-library tools, such as BookLore, BookOrbit or Calibre, can provide one). Simple Lore sends requests
-only to the address you enter: to sign in, browse, search, download and stream, and, for
-Audiobookshelf, to read and save your listening and reading progress. Those servers are run by you
-or by whoever operates them, under their own policies. Simple Lore uses your local network only to
-reach a server you added there.</p>
+<p>You can connect an <strong>Audiobookshelf</strong> server, a <strong>Calibre Content Server</strong>,
+an <strong>SMB Share</strong> (NAS, Mac or PC), or any <strong>OPDS</strong> catalog (such as BookLore
+or BookOrbit). Simple Lore sends requests only to the address you enter: to sign in, browse, search,
+download or copy books, stream audiobooks (Audiobookshelf), and read or save listening progress
+(Audiobookshelf). Those servers are run by you or by whoever operates them, under their own policies.
+Simple Lore uses your local network only to discover or reach servers and shares on your network.</p>
+
+<h2>Optional Reading Sync (KOSync)</h2>
+<p>When you enable <strong>Reading Sync</strong>, Simple Lore sends reading positions, hashed book
+identifiers (partial content and source filename hashes), the app's device name ("Simple Lore"), a
+random installation identifier, and your sync username directly to the server you select, such as
+CrossPoint Sync or a compatible custom or self-hosted KOSync server. Authentication uses the MD5
+password hash required by the KOSync protocol; that authentication value is stored in Keychain and
+may sync through iCloud Keychain when enabled. It is not an encrypted password. Use a trusted server
+and HTTPS when available. Book files and annotations are not transferred by Reading Sync. Arosemena
+Apps does not operate these sync servers or receive your Reading Sync data. The operator of your
+chosen server handles data in accordance with its own practices.</p>
 
 <h2>Follow Along</h2>
 <p>Preparing a book for Follow Along uses Apple's on-device speech recognition. The audio and text are
@@ -73,8 +84,9 @@ Notifications, Simple Lore posts local notifications from your device when downl
 your attention. No push service or remote server is involved.</p>
 
 <h2>Purchases</h2>
-<p>Optional tips are processed by Apple through the App Store. Simple Lore learns only whether a
-purchase succeeded and receives no payment details. Tips unlock nothing.</p>
+<p>Simple Lore Plus (an optional one-time purchase) and optional tips are processed by Apple through
+the App Store. Simple Lore learns only whether a purchase succeeded and receives no payment details.
+Tips unlock nothing.</p>
 
 <h2>What is not collected</h2>
 <p>No analytics, no crash-reporting service, no advertising identifiers, no location, no contacts,

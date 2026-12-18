@@ -61,16 +61,28 @@ off with <strong>Show Cover When Folded</strong> in Settings. Your servers are u
 book's details to see each version, choose a default, or tap <strong>Separate into Its Own
 Book</strong>. To group copies yourself, use <strong>Group With…</strong> on the details page.</p>
 
-<h2>Servers</h2>
+<h2>Servers and shares</h2>
 
-<h3>Which servers can I connect?</h3>
-<p>Settings → <strong>Add a Server</strong> offers two connection types:</p>
+<h3>Which servers and folders can I connect?</h3>
+<p>Settings → <strong>Add a Server</strong> offers five free connection types:</p>
 <ul>
-  <li><strong>Audiobookshelf</strong>: a built-in connection for Audiobookshelf servers. Browse, download, stream, and sync listening progress. Sign in with your normal username and password.</li>
-  <li><strong>OPDS Catalog</strong>: a standard catalog format offered by many library tools, such as BookLore, BookOrbit or Calibre. Browse and download only. Turn on OPDS in your server's settings, then use the catalog address and, if needed, its username and password.</li>
+  <li><strong>Audiobookshelf</strong>: browse, download, stream, and sync listening progress. Sign in with your normal username and password.</li>
+  <li><strong>Calibre</strong>: connect to your Calibre Content Server (HTTP Digest, Basic, or no login), browse multiple libraries, and download supported EPUB, PDF, and CBZ books.</li>
+  <li><strong>SMB Share</strong>: connect directly to a NAS, Mac, or PC over SMB2, discover nearby shares on your network, browse in place, and tap any book to copy it for offline reading.</li>
+  <li><strong>OPDS Catalog</strong>: browse and download from compatible OPDS 1 or OPDS 2 catalogs such as BookLore or BookOrbit.</li>
+  <li><strong>Folder (Watched Folders)</strong>: watch a folder from Files, iCloud Drive, or a mounted network share in place and copy books on tap.</li>
 </ul>
-<p>Simple Lore doesn't sync reading progress with OPDS servers, Calibre or KOReader; progress for
-those books stays in Simple Lore and in iCloud if it's on.</p>
+
+<h2>Reading Sync (KOSync)</h2>
+
+<h3>How do I sync my place with KOReader or CrossPoint?</h3>
+<ol>
+  <li>Open <strong>Settings → Reading Sync</strong> and choose <strong>CrossPoint Sync</strong> (a public KOSync server compatible with both KOReader and CrossPoint) or <strong>Custom Server</strong> to enter your own or a community-hosted KOSync server URL.</li>
+  <li>Sign in with your sync account, or tap <strong>Create Account</strong> if the server allows registration (some custom servers restrict new accounts to an administrator).</li>
+  <li>Configure the exact same server URL and account in CrossPoint or in KOReader's Progress Sync plugin.</li>
+  <li>Open the same book edition on each device (with the same filename when filename matching is used). Your place uploads when you turn pages or close a book and pulls when you open it. Tap <strong>Sync Now</strong> to push queued updates and pull recent books, and expand <strong>Details</strong> to inspect each book's latest status.</li>
+</ol>
+<p>Only reading progress is synced—never book files or annotations. Offline updates retry automatically when you reconnect, and distant remote positions ask before replacing your place. Note: KOReader's legacy public endpoint (<code>sync.koreader.rocks</code>) has experienced extended upstream outages; choose CrossPoint Sync or another working KOSync server on all devices instead.</p>
 
 <h3>The server can't be reached.</h3>
 <ul>
@@ -119,11 +131,14 @@ disagree about where you are, Simple Lore asks which to keep instead of jumping 
 other devices if iCloud Keychain is turned on (Settings → [your name] → iCloud → Passwords). If it's
 off, the server still appears on your other devices, and Simple Lore asks for its password there.</p>
 
-<h2>Free, for good</h2>
+<h2>Free to read, plus if you want more</h2>
 
-<h3>Is Simple Lore really free?</h3>
-<p>Yes. Every feature is free, with no ads, subscriptions or limits. Tips in Settings → Support the
-Developer are optional and unlock nothing.</p>
+<h3>What is free vs. Simple Lore Plus?</h3>
+<p>Reading, listening, Read &amp; Listen, Follow Along, iCloud sync, Watched Folders, SMB Share,
+Calibre, Audiobookshelf, OPDS, and Reading Sync are all free, with no ads, subscriptions, or book
+limits. <strong>Simple Lore Plus</strong> is an optional one-time purchase (with Family Sharing) that
+adds Read Aloud, Home and Lock Screen widgets, extra reading fonts, alternate app icons, Voice Boost
+&amp; Smart Speed, and Reading Stats. Tips unlock nothing.</p>
 
 <footer><p>Simple Lore is made by Arosemena Apps. <a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a></p></footer>
 </div>
